@@ -1,0 +1,1 @@
+{"name":"dawnguard-lab","version":"0.1.0","private":true,"type":"module","scripts":{"test":"node --test","start":"node agent.js"},"dependencies":{"@future-agi/omega-core":"^1.2.0","@future-agi/omega-memory":"^1.2.0","@future-agi/omega-sdk":"^1.2.0"}}
